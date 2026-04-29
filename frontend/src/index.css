@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body, #root {
+    height: 100%;
+  }
+  body {
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer components {
+  .input {
+    @apply w-full px-3 py-2 bg-white border border-slate-300 rounded-lg text-sm text-slate-900 placeholder-slate-400 outline-none transition;
+  }
+  .input:focus {
+    @apply border-brand-500 ring-2 ring-brand-50;
+  }
+}
+
+.leaflet-container {
+  font: inherit;
+  height: 100%;
+  width: 100%;
+}
+.leaflet-popup-content { font-size: 13px; margin: 10px 12px; }
